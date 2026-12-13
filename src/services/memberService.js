@@ -408,6 +408,7 @@ export async function submitAvailabilityTimes(timeData) {
       Friday: FridaySlots,
       Saturday: SaturdaySlots,
       Sunday: SundaySlots,
+      'Availability Updated': { date: { start: new Date().toISOString() } },
     },
   });
 }
